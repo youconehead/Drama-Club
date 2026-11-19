@@ -1,8 +1,12 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
 body{
     background-color: black;
     color: white;
-    font-family: "Cantarell", sans-serif;
+    font-family: "Urbanist";
+    font-size: larger;
+    background-image: url('curtain.png');
+    background-repeat: no-repeat;
+    background-position: center;
 }
 @keyframes fadeIn {
   from { opacity: 0; }
